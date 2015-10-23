@@ -1,4 +1,4 @@
-# Tietorakenteiden harjoitustyö syksy 2015 periodi 1
+# Tietorakenteiden harjoitustyö syksy 2015 periodi 2
 
 ## Ohjaajat
 
@@ -8,9 +8,7 @@
 ## Pajaohjaus
 
 Järjestetään pajaluokassa B221.
-
-* Tiistaisin klo 16
-* Torstaisin klo 13
+Ajat ilmoitetaan myöhemmin.
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
@@ -22,7 +20,7 @@ Kursilla opiskelija toteuttaa ohjelman, joka ratkaisee jonkin ohjelmointiongelma
  
 Kurssi pidetään osittain verkkokurssina, kaikki viikoittaiset palautukset tapahtuvat verkon kautta. Ainoa pakollinen tapaaminen laitoksella on aloitusluento sekä loppudemot.
  
-Ohjelma toteutetaan **ohjaajan hyväksymällä** kielellä (esim. Java, Python, jne.), sen ohjelmointikäytänteitä noudattaen. 
+Ohjelma toteutetaan **ohjaajan hyväksymällä** kielellä (esim. Java, C, jne.), sen ohjelmointikäytänteitä noudattaen. 
 
 Kurssin ensisijainen tavoite on oppia toteuttamaan itse tietorakenteita, ja tästä syystä tarvittavat algoritmit ja tietorakenteet tulee toteuttaa itse. Nyrkkisääntönä vain perustietotyyppejä, taulukoita ja merkkijonoja saa käyttää, muu on tehtävä itse, erityisesti Tietorakenteet-kurssilla opetellut rakenteet. Muita apuvälineitä, kuten tiedostonkäsittelyluokkia, saa tietenkin käyttää. Valmiita tietorakenteita (esim. Javassa: ArrayList, HashMap...) tai algoritmeja (esim. Collections.sort) ei saa käyttää lopullisessa työssä. Jos olet epävarma jonkin luokan käyttämisestä, kysy ohjaajalta. 
  
