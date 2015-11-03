@@ -11,58 +11,55 @@
 # Viikko 2:
 
 * Palautus 2: torstai 5.11. klo 23:59
-    * Dokumentaatio: Kirjoitetusta koodista kattava JavaDoc.
+    * Dokumentaatio: Kirjoitettu koodi täysin kommentoitua (esim. Javalla tehdyssä työssä Javadoc-kommentit)
     * Viikkoraportti numero 2: ks. [Palautukset](Palautukset)
-    * Ohjelma: Aloitettu ydinalueen toteutus javan valmista kalustoa käyttäen.
-    * Testaus: Koodin *kattava* testaus. Suosittelemme lämpimästi JUnit-testausta, tämä helpottaa omaa työtä ja ongelmien selvittämistä.
+    * Ohjelma: Aloitettu ydinalueen toteutus käyttäen tarvittaessa esim. Javan valmiita tietorakenteita (ArrayList, HashMap yms.). Nämä korvataan myöhemmin omilla tietorakenteilla, mutta useissa tapauksissa ohjelman toteutus on helpompi aloittaa jostain muusta kuin tietorakenteista.
+    * Testaus: Koodin *kattava* yksikkötestaus. (esim. Javalla tehdyssä työssä JUnit)
 
 # Viikko 3:
 
-* Ensimmäiset vertaisarvioinnit jaetaan
+* Ensimmäiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 * Salli issuet vertaisarviointia varten, katso [Issueiden luonnin salliminen repoon](Issueiden-luonnin-salliminen-repoon)
 
 * Palautus 3: torstai 12.11. klo 23:59
-    * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc.
+    * Dokumentaatio: Kirjoitettu koodi kommentoitu.
     * Viikkoraportti numero 3
-    * Ohjelma: Ydinalue valmis, aloitettu omien tietorakenteiden toteutus.
-    * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.
+    * Ohjelma: Ohjelman ydinalue edennyt, aloitettu mahdollisesti jo omien tietorakenteiden toteutus.
+    * Testaus: Koodin *kattava* yksikkötestaus.
 
 # Viikko 4:
 
 * Palautus 4: torstai 19.11. klo 23:59
     * Vertaisarviointi tehtynä
-    * Dokumentaatio: 100% kattava JavaDoc. Aloitettu toteutus- ja testausdokumentaatio.
+    * Dokumentaatio: Koodi kommentoitua. Aloitettu kirjoittamaan toteutus- ja testausdokumentaatiota.
     * Viikkoraportti numero 4
-    * Ohjelma: Tietorakenteiden toteutus suurinpiirtein valmiina.
-    * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus.  Aloitettu suorituskykytestaus.
+    * Ohjelma: Ohjelman ydintoiminta valmis. Omia tietorakenteita aloitettu.
+    * Testaus: Koodin *kattava* yksikkötestaus. Aloitettu suorituskyky- tai muu aiheeseen sopiva testaus (kirjoita näistä testausdokumenttiin). 
+
  
 # Viikko 5:
-* Ma-To: "Ohjausta verkossa ja laitoksella"
-* Toiset vertaisarvioinnit jaetaan
+* Toiset vertaisarvioinnit jaetaan viikon palautuksen jälkeen
 
 * Palautus 5: torstai 26.11. klo 23.59
-   * Dokumentaatio: Kirjoitetusta koodista 100% kattava JavaDoc. Lähes valmiit dokumentit. Toteutus- ja testausdokumentaatiota kirjoitettu.
+   * Dokumentaatio: Kirjoitettu koodi kommentoitua. Toteutus- ja testausdokumentaatiota kirjoitettu.
    * Viikkoraportti numero 5
-   * Ohjelma: Kaikki tietorakenteet ja algoritmit toteutettu itse. 
-   * Testaus: Koodin *kattava* JUnit (tai vastaava) testaus. Suorituskykytestausta tehty.
+   * Ohjelma: Tietorakenteet ja algoritmit toteutettu itse. 
+   * Testaus: Koodin *kattava* yksikkötestaus. Suorituskykytestausta tehty.
 
 # Viikko 6:
-* Ma-To: "Ohjausta verkossa ja laitoksella"
-* Työn loppuhiontaa
 
 * Palautus 6: torstai 3.12. klo 23.59
     * Vertaisarviointi tehtynä
-    * Dokumentaatio, ohjelma, testaus: Kaikki edenneet tai projekti valmis
+    * Dokumentaatio, ohjelma, testaus: Kaikki edenneet tai valmiita
     * Viikkoraportti numero 6
  
 # Viikko 7:
-* Ma-To: "Ohjausta verkossa ja laitoksella"
 
 * DEMOTILAISUUS 
 
 # LOPULLINEN PALAUTUS
 * Dokumentaatio: 
-    * 100% kattava JavaDoc (tai muu ohjaajan kanssa sovittu kommentointi)
+    * 100% kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
          * Määrittelydokumentti (ei tarvitse päivittää alkuperäisestä)
          * Toteutusdokumentti
@@ -72,10 +69,10 @@
 
 * Ohjelma: 
     * Suoritettava ohjelma (esim. jar-tiedosto)
-    * Kaikki tietorakenteet ja algoritmit toteutettu itse. 
-    * Työ valmis ja hiottu mahdollisimman nopeaksi ja helposti jatkokehitettäväksi.
+    * Kaikki tietorakenteet ja algoritmit toteutettu itse 
+    * Työ valmis ja hiottu
 
 * Testaus: 
-    * Koodin *kattava* JUnit (tai vastaava) testaus
-    * Dokumentoitu koodin testaus. 
-    * Graafinen esitys aikavaativuuksien toteutumisesta empiirisen testauksen perusteella.
+    * Koodin *kattava* yksikkötestaus
+    * Dokumentoitu ohjelman testaus testausdokumenttiin
+    * Graafinen esitys esim. aikavaativuuksien toteutumisesta empiirisen testauksen perusteella
