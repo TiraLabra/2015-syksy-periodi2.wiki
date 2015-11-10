@@ -7,8 +7,7 @@
 
 ## Pajaohjaus
 
-Järjestetään pajaluokassa B221.
-Ajat ilmoitetaan myöhemmin.
+to klo 15-16 Exactumin kakkoskerroksen keskimmäisellä sohvalla/koneilla. Jos aika ei sovi, ota yhteyttä niin sovitaan toinen aika.
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
