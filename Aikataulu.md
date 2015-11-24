@@ -57,7 +57,7 @@
 
 * DEMOTILAISUUS 
 
-# LOPULLINEN PALAUTUS
+# LOPULLINEN PALAUTUS sunnuntai 20.12. klo 23.59
 * Dokumentaatio: 
     * 100% kommentoitu koodi (jos käytit Javaa, generoi Javadoc ja lisää palautukseen)
     * Valmiit dokumentit:
