@@ -55,7 +55,7 @@
  
 # Viikko 7:
 
-* DEMOTILAISUUS 
+* Demotilaisuudet pe 11.12. klo 16.15-> ja to 17.12. klo 12.15->. Molemmat huoneessa A218.
 
 # LOPULLINEN PALAUTUS sunnuntai 20.12. klo 23.59
 * Dokumentaatio: 
