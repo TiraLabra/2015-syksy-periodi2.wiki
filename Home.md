@@ -5,9 +5,10 @@
 * Mikko Kumara (kumikumi at cs.helsinki.fi, kumikumi @ IRCNet)
 * Noora Imberg (imberg at cs.helsinki.fi, theeta @ IRCNet)
 
-## Pajaohjaus
+## Demotilaisuudet
 
-to klo 15-16 Exactumin kakkoskerroksen keskimmäisellä sohvalla/koneilla. Jos aika ei sovi, ota yhteyttä niin sovitaan toinen aika.
+Demotilaisuudet pe 11.12. klo 16.15-> ja to 17.12. klo 12.15->
+Molemmat tilaisuudet huoneessa A218
 
 ## IRC
 Kurssin IRC-kanava on **#tiralabra** @IRCnet.
